@@ -12,5 +12,7 @@ Ceux-ci sont au nombre de 3:
 - Augmentation de l'altitude
 - Abaissement de l'altitude
 - Nivellement de l altitude
-
-![](<iframe src='https://gfycat.com/ifr/BelovedSecondhandDouglasfirbarkbeetle' frameborder='0' scrolling='no' width='1908' height='1068' allowfullscreen></iframe>)
+ 
+<img src="https://thumbs.gfycat.com/LittleEnviousAfricanhornbill-size_restricted.gif" width="520" height="350" />
+<img src="https://thumbs.gfycat.com/SoggyBreakableInchworm-size_restricted.gif" width="520" height="350" />
+<img src="https://thumbs.gfycat.com/InsecureIllegalIndianrockpython-size_restricted.gif" width="520" height="350" />
